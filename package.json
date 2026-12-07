@@ -1,0 +1,12 @@
+{
+  "name": "citrine-local-tools",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "qrcode": "1.5.4"
+  }
+}

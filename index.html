@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#151822" />
+    <meta name="description" content="Citrine is a private set of browser-local tools." />
+    <title>Citrine — private browser tools</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" id="sidebar">
+        <div class="brand-row">
+          <a class="brand" href="#home" aria-label="Citrine home">
+            <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span>Citrine</span>
+          </a>
+          <button class="icon-button desktop-only" id="sidebar-toggle" aria-label="Collapse sidebar" title="Collapse sidebar">☰</button>
+        </div>
+
+        <button class="search-launch sidebar-search" id="search-launch" type="button">
+          <span aria-hidden="true">⌕</span><span>Search tools</span><kbd>⌘ K</kbd>
+        </button>
+
+        <nav class="primary-nav" aria-label="Workspace">
+          <a href="#home" class="nav-item is-active" data-home-link><span aria-hidden="true">⌂</span>Home</a>
+          <button class="nav-item" id="recent-link" type="button"><span aria-hidden="true">◴</span>Recent</button>
+          <button class="nav-item" id="favorites-link" type="button"><span aria-hidden="true">★</span>Favorites</button>
+        </nav>
+
+        <div class="sidebar-label">Tool groups</div>
+        <nav class="category-nav" aria-label="Tool groups">
+          <button class="category-item is-selected" data-category="all" type="button"><span class="category-dot dot-all"></span>All tools <b>10</b></button>
+          <button class="category-item" data-category="developer" type="button"><span class="category-dot dot-dev"></span>Developer <b>6</b></button>
+          <button class="category-item" data-category="security" type="button"><span class="category-dot dot-security"></span>Security <b>2</b></button>
+          <button class="category-item" data-category="utilities" type="button"><span class="category-dot dot-utility"></span>Utilities <b>2</b></button>
+        </nav>
+
+        <div class="sidebar-spacer"></div>
+        <div class="sidebar-note">
+          <span class="status-pulse"></span>
+          <span><strong>Local by design</strong><br />Your tool inputs stay in this tab.</span>
+        </div>
+      </aside>
+
+      <main id="home" class="main-content">
+        <header class="topbar">
+          <button class="icon-button mobile-only" id="mobile-menu" type="button" aria-label="Open navigation">☰</button>
+          <div class="crumb">Dashboard <span>/</span> Local workspace</div>
+          <div class="topbar-actions">
+            <button class="topbar-search" id="topbar-search" type="button" aria-label="Search tools">⌕ <span>Search</span><kbd>⌘ K</kbd></button>
+            <button class="icon-button" id="theme-toggle" type="button" aria-label="Switch to dark theme" title="Switch theme">◐</button>
+          </div>
+        </header>
+
+        <section class="hero" aria-labelledby="hero-title">
+          <div class="eyebrow"><span class="eyebrow-spark">✦</span> Private browser utilities</div>
+          <h1 id="hero-title">Useful tools, <em>right where you work.</em></h1>
+          <p>Format, generate, decode, and inspect without sending your input to an app server.</p>
+          <div class="hero-actions">
+            <button class="primary-button" id="explore-tools" type="button">Explore all tools <span aria-hidden="true">↗</span></button>
+            <button class="quiet-button" id="hero-search" type="button">⌕ Find a tool <kbd>⌘ K</kbd></button>
+          </div>
+          <div class="hero-orb" aria-hidden="true"><span></span><span></span><span></span></div>
+        </section>
+
+        <section class="trust-strip" aria-label="Privacy commitments">
+          <div><span class="trust-icon">◉</span><span><strong>Browser-local</strong> Inputs are processed here</span></div>
+          <div><span class="trust-icon">◌</span><span><strong>No account</strong> Start with a click</span></div>
+          <div><span class="trust-icon">⌘</span><span><strong>Keyboard-first</strong> Open tools fast</span></div>
+        </section>
+
+        <section class="section-block" aria-labelledby="quick-title">
+          <div class="section-heading">
+            <div><span class="section-kicker">Start here</span><h2 id="quick-title">Your toolkit</h2></div>
+            <span class="result-count" id="tool-count">10 tools</span>
+          </div>
+          <div class="tool-grid" id="tool-grid" aria-live="polite"></div>
+        </section>
+
+        <section class="workspace-grid" aria-label="Personal workspace">
+          <article class="panel recent-panel">
+            <div class="panel-heading"><div><span class="section-kicker">This browser</span><h2>Recently opened</h2></div><button class="text-button" id="clear-recents" type="button">Clear</button></div>
+            <div id="recent-list" class="recent-list"></div>
+          </article>
+          <article class="panel favorites-panel">
+            <div class="panel-heading"><div><span class="section-kicker">Pin what matters</span><h2>Favorites</h2></div><span class="mini-star" aria-hidden="true">★</span></div>
+            <div id="favorite-list" class="favorite-list"></div>
+          </article>
+        </section>
+
+        <section class="most-used section-block" aria-labelledby="popular-title">
+          <div class="section-heading">
+            <div><span class="section-kicker">Curated launch set</span><h2 id="popular-title">Most useful first</h2></div>
+            <span class="subtle-note">Local &amp; practical</span>
+          </div>
+          <p class="section-copy">Chosen from published popular-tool lists from comparable collections—not a claim of universal traffic rankings.</p>
+          <ol class="popular-list" id="popular-list"></ol>
+        </section>
+
+        <footer class="footer">
+          <a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>Citrine</a>
+          <span>Small browser tools for focused work.</span>
+          <a href="https://github.com/Durvankur4/Citrine" target="_blank" rel="noreferrer">Source</a>
+        </footer>
+      </main>
+    </div>
+
+    <dialog id="command-dialog" class="command-dialog" aria-labelledby="command-title">
+      <div class="command-head"><span id="command-title">Find a tool</span><button class="icon-button" data-close-command type="button" aria-label="Close search">×</button></div>
+      <label class="command-input-wrap"><span aria-hidden="true">⌕</span><input id="command-input" type="search" autocomplete="off" placeholder="Search JSON, password, hash…" /></label>
+      <div class="command-results" id="command-results"></div>
+      <p class="command-help"><kbd>↑</kbd><kbd>↓</kbd> navigate <kbd>Enter</kbd> open <kbd>Esc</kbd> close</p>
+    </dialog>
+
+    <dialog id="tool-dialog" class="tool-dialog" aria-labelledby="tool-title"></dialog>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="vendor/qrcode.min.js" defer></script>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
