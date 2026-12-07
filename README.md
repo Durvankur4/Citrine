@@ -1,5 +1,7 @@
 # Citrine
 
+The app is still in its initial stage fell free to contact me! i'm trying to make it opensource
+
 Citrine is a small, privacy-first collection of browser-local utilities. It is inspired by the fast dashboard and command-palette workflow of modern utility sites, but uses original branding, visuals, and implementation. There are no sponsor placements or sponsor copy.
 
 ## Included tools
