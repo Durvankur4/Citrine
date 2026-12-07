@@ -33,3 +33,6 @@ Then open `http://localhost:4173`.
 ## Privacy
 
 Tool input is processed in the browser. The QR renderer is bundled locally from the [qrcode](https://github.com/soldair/node-qrcode) package (MIT); QR content is generated locally and is not sent to a service.
+
+
+<img width="1352" height="878" alt="Screenshot 2026-12-07 at 4 25 16 PM" src="https://github.com/user-attachments/assets/7e2be2f9-42a7-43e8-bdc7-d631d2198ed8" />
